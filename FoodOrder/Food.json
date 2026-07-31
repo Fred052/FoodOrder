@@ -1,0 +1,341 @@
+[
+    {
+        "menu": "Burger",
+        "image": "burger",
+        "foodTypes": [
+            {
+                "name": "Bigfoot Burger",
+                "image": "burger",
+                "price": 12
+            },
+            {
+                "name": "Cheese Burger",
+                "image": "burger",
+                "price": 13
+            },
+            {
+                "name": "Meteor Burger",
+                "image": "burger",
+                "price": 14
+            },
+            {
+                "name": "Beefcake Burger",
+                "image": "burger",
+                "price": 15
+            },
+        ]
+    },
+    {
+        "menu": "Asia",
+        "image": "burger",
+        "foodTypes": [
+            {
+                "name": "Fry Sauce",
+                "image": "burger",
+                "price": 20
+            },
+            {
+                "name": "Fry",
+                "image": "burger",
+                "price": 21
+            },
+            {
+                "name": "Beef",
+                "image": "burger",
+                "price": 24
+            },
+            {
+                "name": "Mapo Tofu ",
+                "image": "burger",
+                "price": 25
+            },
+        ]
+    },
+    {
+        "menu": "Asia",
+        "image": "burger",
+        "foodTypes": [
+            {
+                "name": "Fry Sauce",
+                "image": "burger",
+                "price": 20
+            },
+            {
+                "name": "Fry",
+                "image": "burger",
+                "price": 21
+            },
+            {
+                "name": "Beef",
+                "image": "burger",
+                "price": 24
+            },
+            {
+                "name": "Mapo Tofu ",
+                "image": "burger",
+                "price": 25
+            },
+        ]
+    },
+    {
+        "menu": "Asia",
+        "image": "burger",
+        "foodTypes": [
+            {
+                "name": "Fry Sauce",
+                "image": "burger",
+                "price": 20
+            },
+            {
+                "name": "Fry",
+                "image": "burger",
+                "price": 21
+            },
+            {
+                "name": "Beef",
+                "image": "burger",
+                "price": 24
+            },
+            {
+                "name": "Mapo Tofu ",
+                "image": "burger",
+                "price": 25
+            },
+        ]
+    },
+    {
+        "menu": "Asia",
+        "image": "burger",
+        "foodTypes": [
+            {
+                "name": "Fry Sauce",
+                "image": "burger",
+                "price": 20
+            },
+            {
+                "name": "Fry",
+                "image": "burger",
+                "price": 21
+            },
+            {
+                "name": "Beef",
+                "image": "burger",
+                "price": 24
+            },
+            {
+                "name": "Mapo Tofu ",
+                "image": "burger",
+                "price": 25
+            },
+        ]
+    },
+    {
+        "menu": "Asia",
+        "image": "burger",
+        "foodTypes": [
+            {
+                "name": "Fry Sauce",
+                "image": "burger",
+                "price": 20
+            },
+            {
+                "name": "Fry",
+                "image": "burger",
+                "price": 21
+            },
+            {
+                "name": "Beef",
+                "image": "burger",
+                "price": 24
+            },
+            {
+                "name": "Mapo Tofu ",
+                "image": "burger",
+                "price": 25
+            },
+        ]
+    },
+    {
+        "menu": "Asia",
+        "image": "burger",
+        "foodTypes": [
+            {
+                "name": "Fry Sauce",
+                "image": "burger",
+                "price": 20
+            },
+            {
+                "name": "Fry",
+                "image": "burger",
+                "price": 21
+            },
+            {
+                "name": "Beef",
+                "image": "burger",
+                "price": 24
+            },
+            {
+                "name": "Mapo Tofu ",
+                "image": "burger",
+                "price": 25
+            },
+        ]
+    },
+    {
+        "menu": "Asia",
+        "image": "burger",
+        "foodTypes": [
+            {
+                "name": "Fry Sauce",
+                "image": "burger",
+                "price": 20
+            },
+            {
+                "name": "Fry",
+                "image": "burger",
+                "price": 21
+            },
+            {
+                "name": "Beef",
+                "image": "burger",
+                "price": 24
+            },
+            {
+                "name": "Mapo Tofu ",
+                "image": "burger",
+                "price": 25
+            },
+        ]
+    },
+    {
+        "menu": "Asia",
+        "image": "burger",
+        "foodTypes": [
+            {
+                "name": "Fry Sauce",
+                "image": "burger",
+                "price": 20
+            },
+            {
+                "name": "Fry",
+                "image": "burger",
+                "price": 21
+            },
+            {
+                "name": "Beef",
+                "image": "burger",
+                "price": 24
+            },
+            {
+                "name": "Mapo Tofu ",
+                "image": "burger",
+                "price": 25
+            },
+        ]
+    },
+    {
+        "menu": "Asia",
+        "image": "burger",
+        "foodTypes": [
+            {
+                "name": "Fry Sauce",
+                "image": "burger",
+                "price": 20
+            },
+            {
+                "name": "Fry",
+                "image": "burger",
+                "price": 21
+            },
+            {
+                "name": "Beef",
+                "image": "burger",
+                "price": 24
+            },
+            {
+                "name": "Mapo Tofu ",
+                "image": "burger",
+                "price": 25
+            },
+        ]
+    },
+    {
+        "menu": "Asia",
+        "image": "burger",
+        "foodTypes": [
+            {
+                "name": "Fry Sauce",
+                "image": "burger",
+                "price": 20
+            },
+            {
+                "name": "Fry",
+                "image": "burger",
+                "price": 21
+            },
+            {
+                "name": "Beef",
+                "image": "burger",
+                "price": 24
+            },
+            {
+                "name": "Mapo Tofu ",
+                "image": "burger",
+                "price": 25
+            },
+        ]
+    },
+    {
+        "menu": "Asia",
+        "image": "burger",
+        "foodTypes": [
+            {
+                "name": "Fry Sauce",
+                "image": "burger",
+                "price": 20
+            },
+            {
+                "name": "Fry",
+                "image": "burger",
+                "price": 21
+            },
+            {
+                "name": "Beef",
+                "image": "burger",
+                "price": 24
+            },
+            {
+                "name": "Mapo Tofu ",
+                "image": "burger",
+                "price": 25
+            },
+        ]
+    },
+    {
+        "menu": "Asia",
+        "image": "burger",
+        "foodTypes": [
+            {
+                "name": "Fry Sauce",
+                "image": "burger",
+                "price": 20
+            },
+            {
+                "name": "Fry",
+                "image": "burger",
+                "price": 21
+            },
+            {
+                "name": "Beef",
+                "image": "burger",
+                "price": 24
+            },
+            {
+                "name": "Mapo Tofu ",
+                "image": "burger",
+                "price": 25
+            },
+        ]
+    },
+
+]
